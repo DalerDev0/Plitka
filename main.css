@@ -1,0 +1,140 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.container{
+    width: 1351px;
+    margin: 0 auto;
+}
+li{
+    list-style-type: none ;
+}
+
+.hero__wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 10px;
+  
+   
+
+}
+
+.bg__img {
+    background-image: url("./hasan\ megal.png");
+    background-position: center ;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.nav__ul {
+    display: flex;
+    justify-content: center;
+    gap: 32px;
+   font-size: 20px;
+   
+   color: white;
+}
+.nav__btn{
+    background-color: blue;
+    border-radius: 8px;
+    padding: 8px;
+}
+.wrapper{
+    padding: 198px 653px 50px 347px ;
+    color: white;
+}
+.num{
+    width: fit-content;
+    background-color: #121212;
+    padding: 15px;
+    margin-top: 50px;
+}
+.card{
+    display: flex;
+    gap: 20px;
+    margin-bottom: 100px;
+}
+.hero__wrapperr{
+    display: flex;
+    background-color: black;
+    padding: 150px 280px 100px 100px;
+    color: beige;
+
+
+}
+.hero__malumot{
+padding-top: 45px;
+}
+.hero__sar{
+ padding-top: 145px;
+}
+.card__info{
+  padding-left: 130px;
+ 
+}
+.hero{
+    background-color: black;
+    color: beige;
+    
+    
+}
+.h1{
+   padding: 50px 400px 10px 400px;
+}
+.qorni{
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    text-align: center;
+    padding-bottom: 227px;
+}
+.info{
+   padding: 20px;
+}
+.hero__y{
+    background-color: black;
+    color: beige;
+    padding-bottom: 20px;
+    padding-bottom: -60px;
+}
+.hero__rasm{
+    display: flex;
+    gap: 20px;
+  padding-left: 100px;
+}
+.rras{
+    padding-left: 100px;
+    padding-bottom: 370px;
+}
+.foter__info{
+    display: flex;
+    align-items: center;
+    padding-left: 100px;
+   
+}
+.foter{
+    background-color: black;
+    color: beige;
+    padding-top: 10px;
+}
+.foter__human{
+    display: flex;
+    justify-content: center;
+    gap: 220px;
+    padding-bottom: 150px;
+    
+
+}
+.foter__btn{
+    background-color: rgba(255, 255, 255, 0);
+    color: beige;
+    padding: 10px 30px 10px 30px;
+    margin-top: 30px;
+    border-radius: 30px;
+   border: 1px solid;
+}
+.h2{
+    padding-bottom: 15px;
+    padding-top: 40px;
+}
